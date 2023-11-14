@@ -90,15 +90,18 @@ Sam
   * ControlsPage.cs
   * Each of these forms received a makeover. The buttons, labels, and backgrounds have all been edited to improve visual appeal. 
 * DeathScreen.cs (Added)
-  * Added a form that contains the desired image for the end of game. Also contained on this page is a return to menu button. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/b9c4c96c-782b-48a1-93da-c518475696cd)
+  * Added a form that contains the desired image for the end of game. Also contained on this page is a return to menu button. 
+  ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/b9c4c96c-782b-48a1-93da-c518475696cd)
 
 * Intro.cs (Added)
   * A new form has been added to present the cutscene dialog. Also Contained on this form is a button to continue which always the user to progress to 
     the game.
   * 'textTimer1_Tick()' is used to iterate threw a list of lines of texts. This system is connected to a timer to control the rate at which the method 
-     shows the text. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/cbdd4034-bd3e-4b86-9f49-db6384932ec9)
+     shows the text. 
+  ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/cbdd4034-bd3e-4b86-9f49-db6384932ec9)
 * Collider.cs (Edited)
   * Added a flag (isActive) to check if a collider is still active. Then 
     used 'isActive' in a method call 'Deactivate()'. This method was 
     used to disable collision detection to properly dispose of killed 
-    enemies. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/af3dfab8-8ea4-46a6-b62d-b8847ab8b565)
+    enemies. 
+  ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/af3dfab8-8ea4-46a6-b62d-b8847ab8b565)
