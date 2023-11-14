@@ -20,11 +20,15 @@ Sam
 ## Added Features
 * New Main Menu
   * Players are now invited to start, visit settings, and end the game from a main menu.
+* Character Selection Menu
+  * Playable characters can now be chosen before starting the level.
 * New Combat System.
   * Players will now fight enemies by shooting projectiles by pressing [SPACE]. But watch out because the enemies shoot back!
   * Players are now able to block enemy attacks by pressing the [B] key. Be careful to not walk into the enemies without blocking!
 * New level UI
   * The UI was revamped from the old boring brick to a nice green grass.
+* New level
+  * A level was added with a new map.
 * Music
   * Players are greeted with some nice music when the game is started.
 * Settings Page
@@ -107,3 +111,12 @@ Sam
     used to disable collision detection to properly dispose of killed 
     enemies. 
   ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/af3dfab8-8ea4-46a6-b62d-b8847ab8b565)
+
+* CharacterSelection.cs (Added)
+  * Added a new Form to select two playable characters. When a button is pressed, 
+
+* NextLevel.cs (Added)
+  * Play
+
+* Level2.cs (Added)
+  * Play
