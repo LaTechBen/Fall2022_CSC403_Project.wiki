@@ -34,12 +34,11 @@ Sam
   * When a player dies they will be presented with a death screen with a button to return back to the main menu.
 * Intro Cutscene
   * When a user loads into the game the player will view a cutscene, providing a back story and direction for the game.
-* Inventory
-  * Items found on the ground can be collected and saved to the player's inventory.
-  * Items saved to the inventory can be viewed and used to gain an edge over those pesky enemies!
+
  
 * Bug Fixes:
   * Enemies are now properly disposed off. 
+* 
 
 ## Documentation
 * FrmLevel.cs Additions
@@ -83,48 +82,23 @@ Sam
       * **Stop**()
         * Stops the song and disposes of the resources
 
-* Settings Related Forms (Added / Edited)
+* Settings Related Forms (Edited)
   * InGameSettingsPage.cs
+    * Added a button to exit the game.
   * MainSettingsPage.cs
   * InGameControlsPage.cs
   * ControlsPage.cs
-
+  * Each of these forms received a makeover. The buttons, labels, and backgrounds have all been edited to improve visual appeal. 
 * DeathScreen.cs (Added)
+  * Added a form that contains the desired image for the end of game. Also contained on this page is a return to menu button. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/b9c4c96c-782b-48a1-93da-c518475696cd)
 
+* Intro.cs (Added)
+  * A new form has been added to present the cutscene dialog. Also Contained on this form is a button to continue which always the user to progress to 
+    the game.
+  * 'textTimer1_Tick()' is used to iterate threw a list of lines of texts. This system is connected to a timer to control the rate at which the method 
+     shows the text. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/cbdd4034-bd3e-4b86-9f49-db6384932ec9)
 * Collider.cs (Edited)
   * Added a flag (isActive) to check if a collider is still active. Then 
     used 'isActive' in a method call 'Deactivate()'. This method was 
     used to disable collision detection to properly dispose of killed 
     enemies. ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/af3dfab8-8ea4-46a6-b62d-b8847ab8b565)
-
-* Class Inventory
-    * Variables
-      * List<string> **itemstorage**- saves the names of all items to be stored.
-      * Bool **visible**- used to know if the inventory should be showing or not.
-      * Const Int **padding**- a set distance between all shown items.
-      * Int **selectedItem**- the index of the current item the player can select.
-    * Methods
-      * **addHealthItem**(Item item)
-        * Adds item to the itemStorage list if it currently is not in there.
-        * Returns nothing.
-      * **removeItem**(Item item)
-        * Checks to see if item is in storage and removes it if it is.
-        * Returns nothing.
-      * **setVisible**(bool visible)
-        * Used to change the visibility status of the inventory.
-        * Returns nothing.
-
-* Class Item
-    * Variables
-      * string **NAME**- the name of the item to help with storage.
-      * string **itemType**- sets the type of item which is used to determine its use.
-      * Vector2 **Position**- the set position of the item on the screen.
-      * Collider **Collider**- the collider to be used to know when the item has been collected by the player.
-    * Methods
-      * **useItem**(Player player)
-        * Uses the itemType to determine which use case should be performed.
-        * Health items add to player health, while sugar items give player ability to walk through walls for 20 seconds using a thread.
-        * Returns nothing.
-      * **Countdown**(int timer, Player player)
-        * Used in a separate thread to track the time as it counts down until walls are turned on again.
-        * Returns nothing.
