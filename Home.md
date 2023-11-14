@@ -21,3 +21,19 @@ Sam
 * 
 
 ## Documentation
+* Class Projectile
+  * Properties
+    * Boolean **inFlight**- state of the projectile.
+    * int **GO_INC**- flight speed of the projectile.
+    * int **Damage**- damage of the projectile.
+    * Vector2 **Position**- X and Y position of the projectile.
+    * Collider **Collider**- X and Y of the projectile's collider.
+  * Methods
+    * **arrowMove**(string direction)
+      * Determine which direction to shoot the player's projectile based upon last pressed movement key.
+    * **returnArrow**(Character c)
+      * Returns the arrow projectile to the character once it collides with a player, enemy, or wall.
+    * **calcDirection**(Vector2 player, Vector2 enemy)
+      * Calculates the direction that the enemy's projectile should move based upon the players position.
+    * **enemyArrowMove**(Vector2 direction)
+      * Updates the position and collider of the enemy's projectile.
