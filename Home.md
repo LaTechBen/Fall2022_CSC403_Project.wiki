@@ -120,3 +120,5 @@ Sam
 
 * Level2.cs (Added)
   * Added a new Form that has a new playable map.
+* MainMenu.cs (Added)
+  * Main menu with a start, settings, and quit buttons.
