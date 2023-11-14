@@ -48,3 +48,12 @@ Sam
       * Calculates the direction that the enemy's projectile should move based upon the players position.
     * **enemyArrowMove**(Vector2 direction)
       * Updates the position and collider of the enemy's projectile.
+* Class Sound
+    * Properties
+      * SoundPlayer **song** - class variable that represents the provided music.
+    * Methods
+      * **Play**(UnmanagedMemoryStream music)
+        * Starts the provided music track on a loop
+      * **Stop**()
+        * Stops the song and disposes of the resources
+
