@@ -3,6 +3,15 @@
 ## Summary
 This project is a 2-D combat arena where a player fights against monsters and tries to survive. This game was forked from the [[repository](https://github.com/kcherr1/Fall2020_CSC403_Project)]. If you would like to add any features, please make a pull request and a developer will review!
 
+## How to Play
+* **Movement Keys**
+  * WASD or UP LEFT RIGHT DOWN arrow keys - Basic movement of player
+  * I - Opens Inventory
+    * U - Uses currently selected item
+    * AD or LEFT RIGHT arrow keys - Moves to different items in inventory
+  * B - Blocks all damage
+  * SPACEBAR - shoots player's projectile in the last movement direction
+
 ## Developers
 Ben\
 Eddy\
@@ -32,8 +41,16 @@ Sam
 * 
 
 ## Documentation
+* FrmLevel.cs Additions
+  * **tmrArrowMove_Tick**
+    * Behavior to determine if player's projectile hits an enemy or wall and updates projectile's position every tick.
+  * **tmrCheetoArrowMove_Tick**
+    * Behavior to determine if Cheeto's projectile hits a player or wall and updates projectile's position every tick.
+  * **tmrPoisonArrowMove_Tick**
+    * Behavior to determine if Poison Packet's projectile hits a player or wall and updates projectile's position every tick.
+
 * Class Projectile
-  * Properties
+  * Variables
     * Boolean **inFlight**- state of the projectile.
     * int **GO_INC**- flight speed of the projectile.
     * int **Damage**- damage of the projectile.
@@ -49,7 +66,7 @@ Sam
     * **enemyArrowMove**(Vector2 direction)
       * Updates the position and collider of the enemy's projectile.
 * Class Sound
-    * Properties
+    * Variables
       * SoundPlayer **song** - class variable that represents the provided music.
     * Methods
       * **Play**(UnmanagedMemoryStream music)
