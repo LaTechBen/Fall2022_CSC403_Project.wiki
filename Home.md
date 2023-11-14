@@ -27,7 +27,7 @@ Sam
   * Players are now able to block enemy attacks by pressing the [B] key. Be careful to not walk into the enemies without blocking!
 * New level UI
   * The UI was revamped from the old boring brick to a nice green grass.
-* New level
+* New level 2
   * A level was added with a new map.
 * Music
   * Players are greeted with some nice music when the game is started.
@@ -113,10 +113,10 @@ Sam
   ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/af3dfab8-8ea4-46a6-b62d-b8847ab8b565)
 
 * CharacterSelection.cs (Added)
-  * Added a new Form to select two playable characters. When a button is pressed, 
+  * Added a new Form to select two playable characters. When a button is pressed, the level constructor loads the appropriate character sprite.
 
 * NextLevel.cs (Added)
-  * Play
+  * Added a new Form that redirects player to level 2 or go back to the main menu.
 
 * Level2.cs (Added)
-  * Play
+  * Added a new Form that has a new playable map.
