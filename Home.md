@@ -48,6 +48,14 @@ Sam
     * Behavior to determine if Cheeto's projectile hits a player or wall and updates projectile's position every tick.
   * **tmrPoisonArrowMove_Tick**
     * Behavior to determine if Poison Packet's projectile hits a player or wall and updates projectile's position every tick.
+  * **tmrPoisonMove_Tick**
+    * Handles updating Poison Packet's health bar UI and future movement
+  * **tmrCheetoMove_Tick**
+    * Handles updating Cheeto's health bar UI and future movement
+  * **ArrowHitAWall**
+    * Method that returns a true/false depending if a projectile hits a wall.
+  * **ProjHitAEnemy**
+    * Method that determines if a projectile hits a player or enemy.
 
 * Class Projectile
   * Variables
