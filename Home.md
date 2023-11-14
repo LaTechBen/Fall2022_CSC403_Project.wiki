@@ -41,6 +41,8 @@ Sam
 * Inventory
   * Items found on the ground can be collected and saved to the player's inventory.
   * Items saved to the inventory can be viewed and used to gain an edge over those pesky enemies!
+* Boss
+  * Fight the BOSS when all enemies are dead!
  
 * Bug Fixes:
   * Enemies are now properly disposed off. 
@@ -62,7 +64,10 @@ Sam
     * Method that returns a true/false depending if a projectile hits a wall.
   * **ProjHitAEnemy**
     * Method that determines if a projectile hits a player or enemy.
-  * **
+  * **FrmLevel_KeyDown**
+    * Ability to use projectile, shield, open inventory, use items and bring up settings.
+  * **UpdateHealthBars**
+    * Health Bars are updated to reflect the player's/enemey's/boss's current health remaining.
 * Class Projectile
   * Variables
     * Boolean **inFlight**- state of the projectile.
