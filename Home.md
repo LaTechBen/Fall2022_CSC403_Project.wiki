@@ -18,6 +18,17 @@ Sam
   * The UI was revamped from the old boring brick to a nice green grass.
 * Music
   * Players are greeted with some nice music when the game is started.
+* Settings Page
+  * Players can access the settings page from the main menu and the game.
+  * Players are able to toggle the sound, peek at the game controls, and various other functions.
+* Death Screen
+  * When a player dies they will be presented with a death screen with a button to return back to the main menu.
+* Intro Cutscene
+  * When a user loads into the game the player will view a cutscene, providing a back story and direction for the game.
+
+ 
+* Bug Fixes:
+  * Enemies are now properly disposed off. 
 * 
 
 ## Documentation
