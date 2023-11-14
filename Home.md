@@ -98,7 +98,9 @@ Sam
     the game.
   * 'textTimer1_Tick()' is used to iterate threw a list of lines of texts. This system is connected to a timer to control the rate at which the method 
      shows the text. 
+
   ![image](https://github.com/LaTechBen/Fall2022_CSC403_Project/assets/139780145/cbdd4034-bd3e-4b86-9f49-db6384932ec9)
+
 * Collider.cs (Edited)
   * Added a flag (isActive) to check if a collider is still active. Then 
     used 'isActive' in a method call 'Deactivate()'. This method was 
